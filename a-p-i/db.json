@@ -1,0 +1,37 @@
+{
+    "users": [
+        {
+            "name": "Atif Shamim",
+            "age": 24,
+            "email": "atif2453@gmail.com"
+        },
+        {
+            "name": "ajay sharma",
+            "age": 45,
+            "email": "ajay565@gmail.com"
+        },
+        {
+            "name": "asif shamim",
+            "age": 21,
+            "email": "asif9087@gmail.com"
+        }
+    ],
+    "products": [
+        {
+            "name": "Macbook Pro",
+            "price": 225000,
+            "company": "Apple",
+            "origin": "USA"
+        },
+        {
+            "name": "Royal Enfield",
+            "price": 190000,
+            "origin": "India"
+        },
+        {
+            "name": "BYD",
+            "price": 5000000,
+            "origin": "China"
+        }
+    ]
+}

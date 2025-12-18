@@ -1,0 +1,34 @@
+/* @import "tailwindcss";  */
+.card {
+  border: 2px solid black;
+  width: 350px;
+}
+
+.linkClass {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.text {
+  color: blue;
+  text-decoration: none;
+}
+.details{
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.user-list{
+  display: flex;
+  justify-content: space-around;
+  border: .5px solid black;
+  margin: 10px;
+}
+
+.nameErr{
+  color: red;
+}
+
+.error:focus{
+  outline: red;
+}
